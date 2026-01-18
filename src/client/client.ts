@@ -1,5 +1,4 @@
 import * as THREE from 'three'
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import fragmentShader from './shader/fragmentShader.glsl'
 import simVertex from './shader/simVertex.glsl'
 import simFragment from './shader/simFragment.glsl'
