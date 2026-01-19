@@ -11,9 +11,8 @@ void main() {
 
   float angle = atan(pos.y, pos.x);
 
-  vColor = 0.8 * vec4(0.6 + 0.4*sin(angle+time*0.4));
+  vColor = 0.9 * vec4(0.6 + 0.4*sin(angle+time*0.19));
   // vColor = vec4(1.,1.,1.,1.);
-
 
   vec4 mvPosition = modelViewMatrix * vec4(pos.xyz, 1.);
   gl_PointSize = 2. * ( 1. / -mvPosition.z );

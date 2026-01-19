@@ -62,7 +62,7 @@ function getRenderTarget() {
     return renderTarget
 }
 
-let size = 256
+let size = 128 * 4
 let fbo: THREE.WebGLRenderTarget<THREE.Texture>
 let fbo1: THREE.WebGLRenderTarget<THREE.Texture>
 let fboScene: THREE.Scene
